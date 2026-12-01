@@ -1,0 +1,19 @@
+#   Clase-29
+#   1/12/26
+#   Somos Tres?
+
+Respaldos. 
+
+Cuando hablamos de datos. 
+Solo hablamos del contenido de las tablas
+De las db. No de los otros elementos. 
+
+Las configuraciones y otros componentes 
+de la db se mantienen estables. 
+
+Un respaldo no es solo una copia de los archivos. 
+Tiene que permitir la recuperacion de la informacion. 
+
+Existen dos tipo de respaldo. 
+Logicos.
+Fisicos. 

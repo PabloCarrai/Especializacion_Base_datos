@@ -1,0 +1,25 @@
+#   Clase-30
+#   3/12/26
+#   Somos Dos?
+
+
+
+
+Martes que viene no hay Clase.
+
+Cuando laburas backup logicos. 
+Y tenes que usar importacion entre
+diferentes versiones, el problema 
+se suele dar por elementos usados en la 
+db, vistas, funciones trigger etc. 
+Pero no en datos.
+
+El backup fisico es mas de aplicacion. 
+Como herramienta. Puede ser mas rapido. 
+Pero no suele ser recomendable. 
+
+En cuanto a mapa de caracteres si puede
+Generar problemas a nivel datos, si no esta
+bien definido eso. Mas alla de que en el 
+respaldo logico me traigo bien los datos. 
+
